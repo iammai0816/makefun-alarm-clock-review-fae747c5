@@ -13,10 +13,12 @@ REVIEW = (
 
 
 def main() -> None:
+    # Gate check first: never write a line the scorer would reject.
     assert 1 <= len(REVIEW) <= 140, len(REVIEW)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(REVIEW)
+    print(REVIEW)
 
 
 if __name__ == "__main__":
